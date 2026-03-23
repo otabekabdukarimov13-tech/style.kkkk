@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess Nationality by Name</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Guess Nationality by Name</h1>
+
+        <div class="search-box">
+            <input type="text" id="nameInput" placeholder="Enter a name" autocomplete="off">
+            <button id="submitBtn">Submit</button>
+        </div>
+
+        <div id="results" class="results">
+            <div class="loading" style="display: none;">Loading...</div>
+            <div class="error" style="display: none;"></div>
+            <div class="results-content" style="display: none;">
+                <h3>Possible Nationalities:</h3>
+                <div id="nationalityList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
